@@ -48,7 +48,7 @@
 
 ### ■ きろく
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GusersMissin&show_icons=true&hide_border=true&count_private=false&theme=radical&locale=ja" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GusersMissin&theme=radical" alt="GitHub stats" />
 
 ### ■ じっせき
 
